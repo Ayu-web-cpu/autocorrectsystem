@@ -1,0 +1,11 @@
+streamlit
+numpy
+joblib
+rapidfuzz
+wordfreq
+python-Levenshtein
+transformers
+torch
+pyspellchecker
+xgboost==1.7.6
+scikit-learn==1.6.1
